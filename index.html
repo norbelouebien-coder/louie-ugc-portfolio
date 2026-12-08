@@ -55,7 +55,7 @@ details summary::-webkit-details-marker{display:none}
 <section style="max-width: 1280px; margin: 0 auto; padding: 48px 24px 88px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div style="flex: 999 1 540px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
 <div class="rise" style="align-self: flex-start; display: flex; align-items: center; gap: 10px; padding: 8px 14px; border: 1px solid #34312C; border-radius: 999px; font-size: 14px; font-weight: 500; background: #1C1A18">
-<span class="pulse" style="width: 8px; height: 8px; border-radius: 999px; background: #2F9E5B"></span>Open for November bookings · 5 spots left
+<span class="pulse" style="width: 8px; height: 8px; border-radius: 999px; background: #2F9E5B"></span>Open for bookings
 </div>
 <h1 class="rise d1" style="margin: 0; font-family: Archivo, sans-serif; font-weight: 900; font-stretch: 72%; font-size: clamp(68px, 10vw, 148px); line-height: 0.86; letter-spacing: -0.015em; text-transform: uppercase">Ads people<br><span style="font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; font-stretch: 100%; text-transform: none; letter-spacing: -0.02em; color: #FF7A45">actually</span> watch.</h1>
 <p class="rise d2" style="margin: 0; max-width: 540px; font-size: 19px; color: #C9C2B4"><strong style="color: #F4F1EA">Hyper-realistic AI UGC ads</strong> and brand UGC for creators, business owners and brands. Hook-first, strategy-backed, and made to turn views into leads, without the shoot days.</p>
@@ -393,25 +393,74 @@ var top=[
       { type: 'AI UGC', length: '0:15', title: 'Burgundy Corset Mini Dress', meta: 'Fashion · Spec ad', format: 'Try-on', category: 'Fashion', hasVideo: true, noStats: true, video: 'assets/corset-dress.mp4', poster: 'assets/corset-dress.jpg' }
     ];
 var all=[
-      { type: 'AI UGC', title: 'Energy gel · On the ride', meta: 'Spec ad · Outdoor talking head', label: 'Endurance', hasVideo: true, video: 'assets/energy-gel-ride.mp4', poster: 'assets/energy-gel-ride.jpg' },
-      { type: 'AI UGC', title: 'Supplement capsules · Morning routine', meta: 'Spec ad · Lifestyle routine', label: 'Wellness', hasVideo: true, video: 'assets/capsules-morning.mp4', poster: 'assets/capsules-morning.jpg' },
-      { type: 'AI UGC', title: 'Electrolyte sachet · Post-run', meta: 'Spec ad · Outdoor talking head', label: 'Endurance', hasVideo: true, video: 'assets/electrolyte-run.mp4', poster: 'assets/electrolyte-run.jpg' },
-      { type: 'AI UGC', title: 'Collagen powder · Kitchen demo', meta: 'Spec ad · Product demo', label: 'Beauty', hasVideo: true, video: 'assets/collagen-kitchen.mp4', poster: 'assets/collagen-kitchen.jpg' },
-      { type: 'AI UGC', title: 'Drink drops · Evening routine', meta: 'Spec ad · Talking head demo', label: 'Wellness', hasVideo: true, video: 'assets/drink-drops-evening.mp4', poster: 'assets/drink-drops-evening.jpg' },
-      { type: 'AI UGC', title: 'Daily capsules · Slow morning', meta: 'Spec ad · Aesthetic routine', label: 'Wellness', hasVideo: true, video: 'assets/capsules-aesthetic.mp4', poster: 'assets/capsules-aesthetic.jpg' },
-      { type: 'AI UGC', title: 'Whey protein · Post-workout shake', meta: 'Spec ad · Product demo', label: 'Fitness', hasVideo: true, video: 'assets/whey-shake-kitchen.mp4', poster: 'assets/whey-shake-kitchen.jpg' },
-      { type: 'AI UGC', title: 'Daily capsules · Kitchen chat', meta: 'Spec ad · Talking head', label: 'Wellness', hasVideo: true, video: 'assets/capsules-talk.mp4', poster: 'assets/capsules-talk.jpg' },
-      { type: 'AI UGC', title: 'Whey isolate · Shake demo', meta: 'Spec ad · Product demo', label: 'Fitness', hasVideo: true, video: 'assets/whey-isolate-demo.mp4', poster: 'assets/whey-isolate-demo.jpg' },
-      { type: 'Hook tests', title: 'Whey protein · Hook A', meta: 'Spec ad · “Thirty seconds. Watch.”', hasVideo: true, video: 'assets/whey-hook-a.mp4', poster: 'assets/whey-hook-a.jpg' },
-      { type: 'Hook tests', title: 'Whey protein · Hook B', meta: 'Spec ad · “Stop overthinking…”', hasVideo: true, video: 'assets/whey-hook-b.mp4', poster: 'assets/whey-hook-b.jpg' },
-      { type: 'Brand UGC', title: 'Rescue Me! Barrier Gel Cream', meta: 'Spec ad · Smoochkins', hasVideo: true, video: 'assets/smoochkins-gel-cream.mp4', poster: 'assets/smoochkins-gel-cream.jpg' },
-      { type: 'Brand UGC', title: 'Deep clean · Sink routine', meta: 'Spec ad · Skincare routine', hasVideo: true, video: 'assets/deep-clean-routine.mp4', poster: 'assets/deep-clean-routine.jpg' },
-      { type: 'Brand UGC', title: 'Men’s face wash · Routine', meta: 'Spec ad · Men’s skincare', hasVideo: true, video: 'assets/mens-face-wash.mp4', poster: 'assets/mens-face-wash.jpg' },
-      { type: 'AI UGC', title: 'Creatine · Gym demo', meta: 'Spec ad · Supplement routine', hasVideo: true, video: 'assets/creatine-2.mp4', poster: 'assets/creatine-2.jpg' },
-      { type: 'AI UGC', title: 'Neverfull tote · Unboxing', meta: 'Spec ad · Luxury unboxing', hasVideo: true, video: 'assets/neverfull-unboxing.mp4', poster: 'assets/neverfull-unboxing.jpg' },
-      { type: 'AI UGC', title: 'Corset mini dress · Try-on', meta: 'Spec ad · Fashion', hasVideo: true, video: 'assets/corset-dress.mp4', poster: 'assets/corset-dress.jpg' },
-      { type: 'AI UGC', title: 'Running shoe · Cinematic', meta: 'Spec ad · Product film', hasVideo: true, video: 'assets/running-shoe.mp4', poster: 'assets/running-shoe.jpg' },
-      { type: 'AI UGC', title: 'Wireless mouse · Desk review', meta: 'Spec ad · Tech review', hasVideo: true, video: 'assets/wireless-mouse.mp4', poster: 'assets/wireless-mouse.jpg' }
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Wheycation · Protein Powder Vanilla', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/wheycation-protein.mp4', poster: 'assets/wheycation-protein.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Go Good · Protein shake', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/go-good-protein.mp4', poster: 'assets/go-good-protein.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'Grova · Mushroom Gummies', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/grova-gummies.mp4', poster: 'assets/grova-gummies.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'Bleib Gesund · Prosta capsules', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/bleib-gesund-prosta.mp4', poster: 'assets/bleib-gesund-prosta.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'King Nature · Magnesium Vida', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/king-nature-magnesium.mp4', poster: 'assets/king-nature-magnesium.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'Alpinamed · Algae Oil Omega-3', meta: 'Spec ad · Aesthetic routine', hasVideo: true, video: 'assets/alpinamed-omega3.mp4', poster: 'assets/alpinamed-omega3.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'Nutrexin · Augen eye support', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/nutrexin-augen.mp4', poster: 'assets/nutrexin-augen.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'BIOptimizers · Magnesium Breakthrough', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/bioptimizers-magnesium.mp4', poster: 'assets/bioptimizers-magnesium.jpg' },
+      { type: 'AI UGC', niche: 'Beauty', label: 'Beauty', title: 'Organika · Collagen powder', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/organika.mp4', poster: 'assets/organika.jpg' },
+      { type: 'AI UGC', niche: 'Coffee', label: 'Coffee', title: 'Four Sigmatic · Focus Organic Coffee', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/four-sigmatic-focus.mp4', poster: 'assets/four-sigmatic-focus.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Four Sigmatic · Protein Matcha', meta: 'Spec ad · Product close-up', hasVideo: true, video: 'assets/four-sigmatic-matcha.mp4', poster: 'assets/four-sigmatic-matcha.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Bare Biology · Gym shake', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/bare-biology.mp4', poster: 'assets/bare-biology.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Precon · Complete Shake Cappuccino', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/precon-shake.mp4', poster: 'assets/precon-shake.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Purition · Cocoa shake', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/purition-cocoa.mp4', poster: 'assets/purition-cocoa.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Ritual · Creatine Greens', meta: 'Spec ad · Product close-up', hasVideo: true, video: 'assets/ritual-creatine-greens.mp4', poster: 'assets/ritual-creatine-greens.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Sports Research · Whey Protein', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/sports-research-whey.mp4', poster: 'assets/sports-research-whey.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Ultimate Plant Protein · Strawberry', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/ultimate-plant-protein.mp4', poster: 'assets/ultimate-plant-protein.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Vivo Life · Perform Protein', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/vivo-life-protein.mp4', poster: 'assets/vivo-life-protein.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'Ancient + Brave · Cacao + Collagen', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/ancient-brave.mp4', poster: 'assets/ancient-brave.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'Nature’s Way · Bluey Bone Support Gummies', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/bluey-gummies.mp4', poster: 'assets/bluey-gummies.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'DRV+ · Women’s ProMulti', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/drv-promulti.mp4', poster: 'assets/drv-promulti.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'Free Soul · Greens', meta: 'Spec ad · Product close-up', hasVideo: true, video: 'assets/freesoul-greens.mp4', poster: 'assets/freesoul-greens.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'Liquid I.V. · Hydration Multiplier', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/liquid-iv.mp4', poster: 'assets/liquid-iv.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'Norsan · Daily supplement', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/norsan.mp4', poster: 'assets/norsan.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'Perelel · Daily mix-in', meta: 'Spec ad · Kitchen demo', hasVideo: true, video: 'assets/perelel.mp4', poster: 'assets/perelel.jpg' },
+      { type: 'AI UGC', niche: 'Beauty', label: 'Beauty', title: 'Mary Ruth’s · Vegan Collagen Gummies', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/mary-ruths-gummies.mp4', poster: 'assets/mary-ruths-gummies.jpg' },
+      { type: 'AI UGC', niche: 'Beauty', label: 'Beauty', title: 'Skinade · Targeted Solutions Clear', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/skinade.mp4', poster: 'assets/skinade.jpg' },
+      { type: 'AI UGC', niche: 'Beauty', label: 'Beauty', title: 'Vitl · Hair, Skin & Nails', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/vitl-hair-skin-nails.mp4', poster: 'assets/vitl-hair-skin-nails.jpg' },
+      { type: 'AI UGC', niche: 'Beauty', label: 'Beauty', title: 'Zooki · Super Strength Collagen', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/zooki-collagen.mp4', poster: 'assets/zooki-collagen.jpg' },
+      { type: 'AI UGC', niche: 'Coffee', label: 'Coffee', title: 'Angelino’s Coffee · Italian Roast', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/angelinos-coffee.mp4', poster: 'assets/angelinos-coffee.jpg' },
+      { type: 'AI UGC', niche: 'Coffee', label: 'Coffee', title: 'Silver Bridge Coffee · Light Roast Peru', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/silver-bridge-coffee.mp4', poster: 'assets/silver-bridge-coffee.jpg' },
+      { type: 'AI UGC', niche: 'Coffee', label: 'Coffee', title: 'Schuil Coffee · Michigan Maple', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/schuil-coffee.mp4', poster: 'assets/schuil-coffee.jpg' },
+      { type: 'AI UGC', niche: 'Coffee', label: 'Coffee', title: 'Fabula Coffee · Medium Roast', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/fabula-coffee.mp4', poster: 'assets/fabula-coffee.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Form · Protein shake', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/form-protein.mp4', poster: 'assets/form-protein.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Happy Way · Vegan protein', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/happy-way-protein.mp4', poster: 'assets/happy-way-protein.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Nuzest · Clean Lean Protein', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/nuzest-protein.mp4', poster: 'assets/nuzest-protein.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Bare Blends · Raw Cacao WPI', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/bare-blends-wpi.mp4', poster: 'assets/bare-blends-wpi.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Australian Natural Protein Co. · Whey', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/anpc-whey.mp4', poster: 'assets/anpc-whey.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Bulk Nutrition · WPI', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/bulk-nutrition-wpi.mp4', poster: 'assets/bulk-nutrition-wpi.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Macro Mike · Almond Protein', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/macro-mike-protein.mp4', poster: 'assets/macro-mike-protein.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'In Na · Plant Protein Isolate', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/in-na-protein.mp4', poster: 'assets/in-na-protein.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'PranaOn · Power Plant Protein', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/pranaon-protein.mp4', poster: 'assets/pranaon-protein.jpg' },
+      { type: 'AI UGC', niche: 'Beauty', label: 'Beauty', title: 'Vida Glow · Marine collagen', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/vida-glow.mp4', poster: 'assets/vida-glow.jpg' },
+      { type: 'AI UGC', niche: 'Beauty', label: 'Beauty', title: 'Skin Buzz · Mineral sunscreen', meta: 'Spec ad · Texture demo', hasVideo: true, video: 'assets/skin-buzz.mp4', poster: 'assets/skin-buzz.jpg' },
+      { type: 'AI UGC', niche: 'Beauty', label: 'Beauty', title: 'Edible Beauty · Body cream', meta: 'Spec ad · Texture demo', hasVideo: true, video: 'assets/edible-beauty.mp4', poster: 'assets/edible-beauty.jpg' },
+      { type: 'AI UGC', niche: 'Beauty', label: 'Beauty', title: 'Bold · Collagen Glow', meta: 'Spec ad · Unboxing', hasVideo: true, video: 'assets/bold-collagen.mp4', poster: 'assets/bold-collagen.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'Regul8 · Gut health capsules', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/regul8.mp4', poster: 'assets/regul8.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'The Base Collective · Berberine & Magnesium', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/base-collective.mp4', poster: 'assets/base-collective.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'Arborvitae · Liquid supplement', meta: 'Spec ad · Pour demo', hasVideo: true, video: 'assets/arborvitae.mp4', poster: 'assets/arborvitae.jpg' },
+      { niche: 'Fitness', label: 'Fitness', type: 'AI UGC', title: 'Energy gel · On the ride', meta: 'Spec ad · Outdoor talking head', hasVideo: true, video: 'assets/energy-gel-ride.mp4', poster: 'assets/energy-gel-ride.jpg' },
+      { niche: 'Wellness', label: 'Wellness', type: 'AI UGC', title: 'Supplement capsules · Morning routine', meta: 'Spec ad · Lifestyle routine', hasVideo: true, video: 'assets/capsules-morning.mp4', poster: 'assets/capsules-morning.jpg' },
+      { niche: 'Fitness', label: 'Fitness', type: 'AI UGC', title: 'Electrolyte sachet · Post-run', meta: 'Spec ad · Outdoor talking head', hasVideo: true, video: 'assets/electrolyte-run.mp4', poster: 'assets/electrolyte-run.jpg' },
+      { niche: 'Beauty', label: 'Beauty', type: 'AI UGC', title: 'Collagen powder · Kitchen demo', meta: 'Spec ad · Product demo', hasVideo: true, video: 'assets/collagen-kitchen.mp4', poster: 'assets/collagen-kitchen.jpg' },
+      { niche: 'Wellness', label: 'Wellness', type: 'AI UGC', title: 'Drink drops · Evening routine', meta: 'Spec ad · Talking head demo', hasVideo: true, video: 'assets/drink-drops-evening.mp4', poster: 'assets/drink-drops-evening.jpg' },
+      { niche: 'Wellness', label: 'Wellness', type: 'AI UGC', title: 'Daily capsules · Slow morning', meta: 'Spec ad · Aesthetic routine', hasVideo: true, video: 'assets/capsules-aesthetic.mp4', poster: 'assets/capsules-aesthetic.jpg' },
+      { niche: 'Fitness', label: 'Fitness', type: 'AI UGC', title: 'Whey protein · Post-workout shake', meta: 'Spec ad · Product demo', hasVideo: true, video: 'assets/whey-shake-kitchen.mp4', poster: 'assets/whey-shake-kitchen.jpg' },
+      { niche: 'Wellness', label: 'Wellness', type: 'AI UGC', title: 'Daily capsules · Kitchen chat', meta: 'Spec ad · Talking head', hasVideo: true, video: 'assets/capsules-talk.mp4', poster: 'assets/capsules-talk.jpg' },
+      { niche: 'Fitness', label: 'Fitness', type: 'AI UGC', title: 'Whey isolate · Shake demo', meta: 'Spec ad · Product demo', hasVideo: true, video: 'assets/whey-isolate-demo.mp4', poster: 'assets/whey-isolate-demo.jpg' },
+      { niche: 'Fitness', label: 'Fitness', type: 'Hook tests', title: 'Whey protein · Hook A', meta: 'Spec ad · “Thirty seconds. Watch.”', hasVideo: true, video: 'assets/whey-hook-a.mp4', poster: 'assets/whey-hook-a.jpg' },
+      { niche: 'Fitness', label: 'Fitness', type: 'Hook tests', title: 'Whey protein · Hook B', meta: 'Spec ad · “Stop overthinking…”', hasVideo: true, video: 'assets/whey-hook-b.mp4', poster: 'assets/whey-hook-b.jpg' },
+      { niche: 'Beauty', label: 'Beauty', type: 'Brand UGC', title: 'Rescue Me! Barrier Gel Cream', meta: 'Spec ad · Smoochkins', hasVideo: true, video: 'assets/smoochkins-gel-cream.mp4', poster: 'assets/smoochkins-gel-cream.jpg' },
+      { niche: 'Beauty', label: 'Beauty', type: 'Brand UGC', title: 'Deep clean · Sink routine', meta: 'Spec ad · Skincare routine', hasVideo: true, video: 'assets/deep-clean-routine.mp4', poster: 'assets/deep-clean-routine.jpg' },
+      { niche: 'Beauty', label: 'Beauty', type: 'Brand UGC', title: 'Men’s face wash · Routine', meta: 'Spec ad · Men’s skincare', hasVideo: true, video: 'assets/mens-face-wash.mp4', poster: 'assets/mens-face-wash.jpg' },
+      { niche: 'Fitness', label: 'Fitness', type: 'AI UGC', title: 'Creatine · Gym demo', meta: 'Spec ad · Supplement routine', hasVideo: true, video: 'assets/creatine-2.mp4', poster: 'assets/creatine-2.jpg' },
+      { niche: 'Fashion', label: 'Fashion', type: 'AI UGC', title: 'Neverfull tote · Unboxing', meta: 'Spec ad · Luxury unboxing', hasVideo: true, video: 'assets/neverfull-unboxing.mp4', poster: 'assets/neverfull-unboxing.jpg' },
+      { niche: 'Fashion', label: 'Fashion', type: 'AI UGC', title: 'Corset mini dress · Try-on', meta: 'Spec ad · Fashion', hasVideo: true, video: 'assets/corset-dress.mp4', poster: 'assets/corset-dress.jpg' },
+      { niche: 'Fashion', label: 'Fashion', type: 'AI UGC', title: 'Running shoe · Cinematic', meta: 'Spec ad · Product film', hasVideo: true, video: 'assets/running-shoe.mp4', poster: 'assets/running-shoe.jpg' },
+      { niche: 'Tech', label: 'Tech', type: 'AI UGC', title: 'Wireless mouse · Desk review', meta: 'Spec ad · Tech review', hasVideo: true, video: 'assets/wireless-mouse.mp4', poster: 'assets/wireless-mouse.jpg' }
     ];
 var faqs=[
         { q: 'What is AI UGC?', a: 'Short-form video ads that look and feel like creator content, made with AI characters, scenes and voices. Same native feel, no shoot days.' },
@@ -442,8 +491,8 @@ function render(name,items){
   });
 }
 function draw(){
-  render('tabs',['All','AI UGC','Brand UGC','Hook tests'].map(function(l){return {label:l,pressed:l===filter?'true':'false',bg:l===filter?'#F4F1EA':'transparent',fg:l===filter?'#141312':'#F4F1EA'};}));
-  render('work',all.filter(function(w){return filter==='All'||w.type===filter;}));
+  render('tabs',['All','Coffee','Fitness','Wellness','Beauty','Fashion','Tech'].map(function(l){return {label:l,pressed:l===filter?'true':'false',bg:l===filter?'#F4F1EA':'transparent',fg:l===filter?'#141312':'#F4F1EA'};}));
+  render('work',all.filter(function(w){return filter==='All'||w.niche===filter;}));
 }
 var box=document.getElementById('lightbox'),vid=document.getElementById('lb-video'),last=null;
 function openBox(o){ last=document.activeElement; vid.src=o.video; vid.poster=o.poster||''; document.getElementById('lb-title').textContent=o.title; document.getElementById('lb-meta').textContent=o.meta||''; box.hidden=false; box.style.display='flex'; document.getElementById('lb-close').focus(); vid.play().catch(function(){}); }
