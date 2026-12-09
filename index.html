@@ -393,6 +393,21 @@ var top=[
       { type: 'AI UGC', length: '0:15', title: 'Burgundy Corset Mini Dress', meta: 'Fashion · Spec ad', format: 'Try-on', category: 'Fashion', hasVideo: true, noStats: true, video: 'assets/corset-dress.mp4', poster: 'assets/corset-dress.jpg' }
     ];
 var all=[
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Thorne · Gym shake', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/thorne.mp4', poster: 'assets/thorne.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Kion · Aminos', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/kion-aminos.mp4', poster: 'assets/kion-aminos.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Equip · Prime Protein', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/equip-prime-protein.mp4', poster: 'assets/equip-prime-protein.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Create · Creatine Gummies', meta: 'Spec ad · Taste test', hasVideo: true, video: 'assets/create-creatine-gummies.mp4', poster: 'assets/create-creatine-gummies.jpg' },
+      { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Promix · Protein powder', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/promix-protein.mp4', poster: 'assets/promix-protein.jpg' },
+      { type: 'AI UGC', niche: 'Beauty', label: 'Beauty', title: 'Nutrition Geeks · Collagen Beauty', meta: 'Spec ad · Kitchen demo', hasVideo: true, video: 'assets/nutrition-geeks-collagen.mp4', poster: 'assets/nutrition-geeks-collagen.jpg' },
+      { type: 'AI UGC', niche: 'Beauty', label: 'Beauty', title: 'Bettervits · Collagen capsules', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/bettervits-collagen.mp4', poster: 'assets/bettervits-collagen.jpg' },
+      { type: 'AI UGC', niche: 'Beauty', label: 'Beauty', title: 'Sweet Chemistry · Skincare', meta: 'Spec ad · Application demo', hasVideo: true, video: 'assets/sweet-chemistry.mp4', poster: 'assets/sweet-chemistry.jpg' },
+      { type: 'AI UGC', niche: 'Beauty', label: 'Beauty', title: 'Rowe Casa Organics · Face Cleanser', meta: 'Spec ad · Application demo', hasVideo: true, video: 'assets/rowe-casa-cleanser.mp4', poster: 'assets/rowe-casa-cleanser.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'Fynal Form · Megamind', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/fynal-form-megamind.mp4', poster: 'assets/fynal-form-megamind.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'Amili · Digestion probiotic', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/amili-digestion.mp4', poster: 'assets/amili-digestion.jpg' },
+      { type: 'AI UGC', niche: 'Wellness', label: 'Wellness', title: 'Onnit · Alpha Brain', meta: 'Spec ad · Product review', hasVideo: true, video: 'assets/onnit-alpha-brain.mp4', poster: 'assets/onnit-alpha-brain.jpg' },
+      { type: 'AI UGC', niche: 'Fashion', label: 'Fashion', title: 'Charles & Keith · Mary Jane flats', meta: 'Spec ad · Try-on', hasVideo: true, video: 'assets/charles-keith-flats.mp4', poster: 'assets/charles-keith-flats.jpg' },
+      { type: 'AI UGC', niche: 'Food & Home', label: 'Food & Home', title: 'Brightland · Olive oil', meta: 'Spec ad · In-store haul', hasVideo: true, video: 'assets/brightland-olive-oil.mp4', poster: 'assets/brightland-olive-oil.jpg' },
+      { type: 'AI UGC', niche: 'Food & Home', label: 'Food & Home', title: 'Kindred Black · Glass bottle', meta: 'Spec ad · Product close-up', hasVideo: true, video: 'assets/kindred-black-bottle.mp4', poster: 'assets/kindred-black-bottle.jpg' },
       { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'MyVitamins · Wellness shake', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/myvitamins-shake.mp4', poster: 'assets/myvitamins-shake.jpg' },
       { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Body Protein · Protein powder', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/body-protein.mp4', poster: 'assets/body-protein.jpg' },
       { type: 'AI UGC', niche: 'Fitness', label: 'Fitness', title: 'Gainful · Personalised protein', meta: 'Spec ad · Shake demo', hasVideo: true, video: 'assets/gainful-protein.mp4', poster: 'assets/gainful-protein.jpg' },
@@ -501,7 +516,7 @@ function render(name,items){
   });
 }
 function draw(){
-  render('tabs',['All','Coffee','Fitness','Wellness','Beauty','Fashion','Tech'].map(function(l){return {label:l,pressed:l===filter?'true':'false',bg:l===filter?'#F4F1EA':'transparent',fg:l===filter?'#141312':'#F4F1EA'};}));
+  render('tabs',['All','Coffee','Fitness','Wellness','Beauty','Fashion','Food & Home','Tech'].map(function(l){return {label:l,pressed:l===filter?'true':'false',bg:l===filter?'#F4F1EA':'transparent',fg:l===filter?'#141312':'#F4F1EA'};}));
   render('work',all.filter(function(w){return filter==='All'||w.niche===filter;}));
 }
 var box=document.getElementById('lightbox'),vid=document.getElementById('lb-video'),last=null;
